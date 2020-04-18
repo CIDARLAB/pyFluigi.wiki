@@ -13,7 +13,7 @@ make sure you uncomment this line:
 
 
 ```
-sudo apt-get install libtools
+sudo apt-get install libtools gawk
 cd cola
 ./autogen.sh
 ```
