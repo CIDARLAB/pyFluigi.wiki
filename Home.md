@@ -4,7 +4,16 @@ Install Deps:
 
 Adaptagrams
 
-You need to install libtools first for it it to compile
+The Makefile is broken for gcc > 5. Make sure you switch to gcc 4.8 before compiling it.
+
+You need to install libtools first for it it to compile.
+
+It fails some tests if you don't have cariomm installed so install 
+
+```
+sudo apt-get install libcairo2-dev libcairomm-1.0-dev
+```
+
 
 make sure you uncomment this line:
 ```
