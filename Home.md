@@ -26,3 +26,9 @@ sudo apt-get install libtools gawk
 cd cola
 ./autogen.sh
 ```
+
+
+# Pointing to .so libraries when not compiled to a single shared object
+```
+LD_LIBRARY_PATH="/home/krishna/CIDAR/pyfluigi/bin" python ./fluigi/cmdline.py ./cariotest2.json --route --out out
+```
