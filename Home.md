@@ -32,3 +32,12 @@ Pointing to .so libraries when not compiled to a single shared object
 ```
 LD_LIBRARY_PATH="/home/krishna/CIDAR/pyfluigi/bin" python ./fluigi/cmdline.py ./cariotest2.json --route --out out
 ```
+
+# Updated Poetry Package
+
+```
+sudo apt-get install graphviz libgraphviz-dev pkg-config
+sudo apt-get install libcairo2-dev
+sudo apt install default-jdk
+sudo apt install default-jre
+```
